@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#9f4026",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#474743",
+                    "inverse-surface": "#313030",
+                    "on-secondary-fixed": "#012116",
+                    "surface-container-high": "#eae7e7",
+                    "primary-fixed-dim": "#ffb5a1",
+                    "secondary-fixed": "#c8ead8",
+                    "on-primary-container": "#fffbff",
+                    "secondary": "#466557",
+                    "secondary-container": "#c5e7d6",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#767471",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#89726c",
+                    "on-secondary-fixed-variant": "#2f4d40",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#c8c6c2",
+                    "primary-container": "#bc5639",
+                    "surface-dim": "#dcd9d9",
+                    "surface-container-highest": "#e5e2e1",
+                    "primary-fixed": "#ffdbd1",
+                    "on-primary-fixed": "#3b0900",
+                    "background": "#fcf9f8",
+                    "tertiary-fixed": "#e5e2dd",
+                    "on-tertiary-container": "#fcffe3",
+                    "inverse-primary": "#ffb5a1",
+                    "on-tertiary-fixed": "#1c1c19",
+                    "surface-container": "#f0eded",
+                    "on-primary-fixed-variant": "#802a11",
+                    "on-secondary-container": "#4a695b",
+                    "tertiary": "#5d5c58",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-variant": "#e5e2e1",
+                    "on-background": "#1c1b1b",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#56423d",
+                    "outline-variant": "#ddc0b9",
+                    "inverse-on-surface": "#f3f0ef",
+                    "surface": "#fcf9f8",
+                    "secondary-fixed-dim": "#adcebd",
+                    "on-surface": "#1c1b1b",
+                    "primary": "#9c3e24",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#fcf9f8"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-md": "32px",
+                    "base": "8px",
+                    "margin-desktop": "64px",
+                    "gutter": "32px",
+                    "stack-sm": "16px",
+                    "stack-lg": "64px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Noto Serif TC", "Noto Serif"],
+                    "headline-lg": ["Noto Serif TC", "Noto Serif"],
+                    "display-lg": ["Noto Serif TC", "Noto Serif"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "caption": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-md": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        body { background-color: #fcf9f8; }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopNavBar Shared Component -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-8 md:px-16 h-20 max-w-[1280px] left-1/2 -translate-x-1/2 bg-[#F9F6F1]/90 backdrop-blur-md dark:bg-stone-900/90 shadow-sm dark:shadow-none border-b border-stone-200 dark:border-stone-800">
+<div class="flex items-center gap-8">
+<span class="text-xl font-bold font-['Noto_Serif'] text-[#C35B3E] dark:text-orange-500">Earth &amp; Hearth</span>
+<div class="hidden md:flex gap-6 items-center">
+<a class="font-['Noto_Serif'] text-base tracking-tight text-[#C35B3E] border-b-2 border-[#C35B3E] pb-1 font-semibold" href="#">Discover</a>
+<a class="font-['Noto_Serif'] text-base tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#C35B3E] transition-colors" href="#">Guides</a>
+<a class="font-['Noto_Serif'] text-base tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#C35B3E] transition-colors" href="#">Local Secrets</a>
+<a class="font-['Noto_Serif'] text-base tracking-tight text-stone-600 dark:text-stone-400 hover:text-[#C35B3E] transition-colors" href="#">Recipes</a>
+</div>
+</div>
+<div class="flex items-center gap-4 text-[#C35B3E]">
+<span class="material-symbols-outlined cursor-pointer hover:opacity-80 transition-opacity">search</span>
+<span class="material-symbols-outlined cursor-pointer hover:opacity-80 transition-opacity">person</span>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[819px] w-full overflow-hidden">
+<img alt="Steaming Hot Pot" class="w-full h-full object-cover" data-alt="Close-up of a steaming traditional stone hot pot filled with vibrant green vegetables, sliced wagyu beef, and clear broth with soft steam rising." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGBuQPxDDT0vDt9QFtPafSt69jGOUHfixLTQJ_VrMge7F8Dv9DL6-4TLTHWa8YsawHXZqP3yO0tPDDLs-1NDkNlZ3XQUOSLESwhLhEpbJVB-ZhSiZo9UN_Lhsr6-v-mYo24303wUJSa4XWiJYfGsr7UvdIrDSnQbpG8QzCGJGNLZfVd6gBdxHWklfFcwPnQS_E0pOLEPCKzGTa-3Fnsgo5PmFqp8P4Uv4FH4fsRgx3KD4Fl44abYfx6yg6B3pwfvsi3S0QmiIdXSqj"/>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center text-center px-4">
+<div class="max-w-4xl">
+<h1 class="font-display-lg text-white text-display-lg mb-4 drop-shadow-lg">石二鍋 清水店 - 每一口都是鮮美</h1>
+<p class="font-headline-md text-white/90 text-headline-md italic">尋找純粹的味覺感動，溫暖每一位食客的心</p>
+</div>
+</div>
+</section>
+<!-- Brand Philosophy Section -->
+<section class="max-w-container-max mx-auto py-stack-lg px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div>
+<span class="text-primary font-label-md uppercase tracking-widest mb-4 block">Our Philosophy</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">好肉、好菜、好鍋</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                        石二鍋秉持著對食材的堅持，嚴選在地優質農產品與高品質肉品。在這裡，每一份菜盤都是大自然的饋贈，每一片肉都經過嚴謹挑選。我們的招牌石頭鍋底，透過洋蔥、蒜末爆香，為您勾勒出最迷人的古早風味。
+                    </p>
+<div class="bg-surface-container-low p-stack-md border-l-4 border-primary italic font-headline-md text-on-surface">
+                        「不僅是一頓飯，更是一場關於在地鮮味的深度對話。」
+                    </div>
+</div>
+<div class="relative">
+<img alt="Fresh Vegetables" class="rounded-lg shadow-xl" data-alt="An artistic overhead arrangement of fresh farm vegetables like bok choy, mushrooms, and corn on a rustic wooden table with soft morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHnnxGokaynU5ba9GHWLls5uXuKPRdrgyvh2XdFT1I8zab9mH9igjW2HB8rLwr-QuX68xfEKWlGxc5KPqCh6rsFJthjm3dVVvxzTw2dHsxSoijFeGu2wv4FuwZ5bCcCqZeAxVVH4oKHUiA05NHvSEPTkFvBVt_qCNRfx74K-UA1RgfrLv9mbe9atizH86GCWW7M9i2Q8aBJUwpMEG2lWii0FjBLebnthqvJRpDaBeeRIp0rp_R_ZvNpvQkWxCxcylXkh5j6-K1Ao6Z"/>
+<div class="absolute -bottom-8 -left-8 bg-secondary-container p-6 rounded-lg max-w-[240px]">
+<h4 class="font-label-md text-on-secondary-container mb-2">Signature Drink</h4>
+<p class="text-body-md font-headline-md text-on-secondary-container">經典檸檬冬瓜露</p>
+<p class="text-caption text-on-secondary-fixed-variant mt-1">清新酸甜，解膩首選</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Gallery Bento Grid -->
+<section class="bg-surface-container-lowest py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">嚴選菜單精粹</h2>
+<div class="w-24 h-1 bg-primary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Stone Pot -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-xl h-[400px]">
+<img alt="Signature Stone Pot" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A professional close-up of a traditional Taiwanese stone hot pot base with sizzling onions and garlic." src="signature_stone_pot_base_1777353152129.png"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-8">
+<span class="text-primary-fixed font-label-md">Signature Base</span>
+<h3 class="text-white font-headline-lg">經典石頭鍋底</h3>
+<p class="text-white/80 font-body-md">爆香洋蔥與特製麻油，底蘊深厚的靈魂湯頭</p>
+</div>
+</div>
+<!-- Meat Platter -->
+<div class="group relative overflow-hidden rounded-xl h-[400px]">
+<img alt="Premium Beef" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Thinly sliced marbled beef arranged in a circular pattern on a ceramic plate, professional culinary photography style with dark background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtxqV1w84kNGZaYJ_nEFj4vPDVCAx17VbEGONnz1FBF0Yr3vKVr6qPGdRj-Zai7ZOgVV54nY_FGt96xSlPf2j0OF5giERR-8KCtf3EnDrIiVk-0rYgQ0VbHNRn_NNo5-eH1hPQTi29hBAsyFsX4TcxOBWmL9ts-7i2C8xjV9clGlsVG4bdbfKJtPwFF0FYN6VX5FNGrGPPFlIKi4uxeID-VCn0dZ7_q9L4Y6NY6lfcidSsf4LF03hRtLq_9g8XfALaySpyQe_K4eKh"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-8">
+<span class="text-primary-fixed font-label-md">Meat Choice</span>
+<h3 class="text-white font-headline-md">優質冷藏肉品</h3>
+</div>
+</div>
+<!-- Shabu Shabu -->
+<div class="group relative overflow-hidden rounded-xl h-[300px]">
+<img alt="Shabu Shabu" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Clear golden broth in a minimalist metal pot surrounded by fresh seasonal ingredients and a serene atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFKXlpSdmoDHxWGCZjO4cfwMxwBdJpTKVtOu4EW1ROG2Frd2WN_yAaTs7HBSurZcRrCXVz6U3HPc3WksBpyj4xM1itCrqU41yVmXTrwA-ruc52MU4hxRytHuTJiNmz-DMAiG_dGH7QXJg9ee2A1xRLKviG5XTk3xf3M2kai22KX5BYvwhiRdFRD_6Ckvf5QDFbR_j6uGL5EUReSonHaRnLIwiUhWnd-nkpikldD8yv0BEKLskzOx3hvZX4wWx00i1BAi-YJ0GBwt-d"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6">
+<h3 class="text-white font-headline-md">清香昆布鍋</h3>
+</div>
+</div>
+<!-- Veggie Plate -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-xl h-[300px]">
+<img alt="Fresh Vegetable Plate" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A diverse bowl of fresh greens, mushrooms, taro, and colorful seasonal vegetables, bright and clean food styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI5H_nnL5Uimsu0dKPnvr4XvuKmPm8slMH3dv5havFb2H59FMnWr4A8i9FsKcmN2BDnQf_Y01BjzgY_FaEEtYsp-lzZHHFLJYLd8uUxkYfiD5PpBmhYxZMBqg9u42OkL15WJaRqGIJ5v8L8AN8r3jiOasxnGG6Tzg_RWuXAbsjdG2vr2_mVhprKl4d6JjlzCBDLFcv74kkI0BxS9pXPqSAdvWGxaYKxAtGiuXXBVmINqpmBehF3gf9kWFAtyQchZoeO0T_erJN2XMN"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-8">
+<h3 class="text-white font-headline-md">大份量時蔬盤</h3>
+<p class="text-white/80 font-body-md">產地直送，給您最原始的甘甜滋味</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Hotpot Selection Menu -->
+<section class="bg-background py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<span class="text-primary font-label-md uppercase tracking-widest mb-2 block">Soup Base Selection</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">多元鍋底選擇</h2>
+<div class="w-24 h-1 bg-primary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Spicy Pot -->
+<div class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="h-48 overflow-hidden">
+<img alt="Spicy Hot Pot" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="spicy_hot_pot_base_1777353186142.png"/>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-xl mb-2">勁辣麻辣鍋</h4>
+<p class="text-body-md text-on-surface-variant text-sm">嚴選漢方藥材與四川辣椒，溫潤而不燥辣，底韻十足。</p>
+<div class="mt-4 flex items-center text-primary font-label-md text-xs">
+<span>風味：香辣濃郁</span>
+<span class="mx-2">|</span>
+<span>推薦度：⭐⭐⭐⭐⭐</span>
+</div>
+</div>
+</div>
+<!-- Milk Pot -->
+<div class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="h-48 overflow-hidden">
+<img alt="Milk Cheese Pot" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="milk_cheese_hot_pot_1777353201811.png"/>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-xl mb-2">香濃牛奶鍋</h4>
+<p class="text-body-md text-on-surface-variant text-sm">初鹿鮮乳搭配切達起司，滑順乳香交織鹹香滋味，最受女性歡迎。</p>
+<div class="mt-4 flex items-center text-primary font-label-md text-xs">
+<span>風味：乳香絲滑</span>
+<span class="mx-2">|</span>
+<span>推薦度：⭐⭐⭐⭐</span>
+</div>
+</div>
+</div>
+<!-- Seafood Pot -->
+<div class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="h-48 overflow-hidden">
+<img alt="Seafood Pot" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="seafood_pot_base_1777353534319.png"/>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-xl mb-2">鮮甜海鮮鍋</h4>
+<p class="text-body-md text-on-surface-variant text-sm">主廚每日親自熬製，融合多種海鮮精華，呈現極致的清甜。</p>
+<div class="mt-4 flex items-center text-primary font-label-md text-xs">
+<span>風味：鮮甜清爽</span>
+<span class="mx-2">|</span>
+<span>推薦度：⭐⭐⭐⭐</span>
+</div>
+</div>
+</div>
+<!-- Veggie Pot -->
+<div class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="h-48 overflow-hidden">
+<img alt="Vegetable Pot" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="vegetable_pot_base_1777353519988.png"/>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-xl mb-2">清爽蔬食鍋</h4>
+<p class="text-body-md text-on-surface-variant text-sm">匯集當季時蔬精華，無負擔的純淨口感，品嚐食材的原汁原味。</p>
+<div class="mt-4 flex items-center text-primary font-label-md text-xs">
+<span>風味：甘甜純粹</span>
+<span class="mx-2">|</span>
+<span>推薦度：⭐⭐⭐⭐</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Map & Info Section -->
+<section class="max-w-container-max mx-auto py-stack-lg px-margin-desktop">
+<div class="bg-surface-container rounded-2xl overflow-hidden shadow-sm flex flex-col lg:flex-row">
+<div class="lg:w-1/2 h-[450px]">
+<img alt="Location Map" class="w-full h-full object-cover" data-alt="A stylized minimalist map of Qingshui district in Taichung showing streets and green areas in muted tones." data-location="Qingshui District, Taichung" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8CGOlnK45mKLVpGxDVtw5Hy4pOt80Yt5YdWmlE9C_1mN-aQguoPMiwULCcBvi_WYXg-Zuln8dbld_AO8mtR35WpdnBRtJJIMsNcNlSWJcoQ70BPyBe7wLA4BxpbjFGFcf4-2QTX6-1D_-qMQqk2jH--ZjVWOXRun-05fccE9adCgZ4WAfTp1ue0ICIuVHyZ-oqnzV6032GtC4Z8McTo4mjN6PmkdHGpZ7cygeH173hP-zdjQAjH84fN1S9hAA3mwM5mJ7cnzfKv88"/>
+</div>
+<div class="lg:w-1/2 p-stack-lg flex flex-col justify-center">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">店鋪資訊</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<h4 class="font-label-md text-primary">地址 Address</h4>
+<p class="font-body-md text-on-surface-variant">台中市清水區中山路 123 號 (清水國中旁)</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div>
+<h4 class="font-label-md text-primary">營業時間 Hours</h4>
+<p class="font-body-md text-on-surface-variant">週一至週日 11:30 – 22:30</p>
+<p class="text-caption text-stone-500 mt-1">最後收客時間 21:30</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">call</span>
+<div>
+<h4 class="font-label-md text-primary">預約電話 Phone</h4>
+<p class="font-body-md text-on-surface-variant">04-2622-XXXX</p>
+</div>
+</div>
+</div>
+<div class="mt-10 flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-label-md hover:opacity-90 transition-opacity">
+                            立即線上訂位
+                        </button>
+<button class="border border-secondary text-secondary px-8 py-3 rounded-full font-label-md hover:bg-secondary/5 transition-colors">
+                            查看完整菜單
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="w-full py-16 px-8 md:px-16 flex flex-col md:flex-row justify-between items-center max-w-[1280px] mx-auto bg-[#F9F6F1] dark:bg-stone-950 border-t border-stone-200 dark:border-stone-800 mt-stack-lg">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<span class="font-['Noto_Serif'] italic text-lg text-stone-800 dark:text-stone-200 block mb-2">Earth &amp; Hearth</span>
+<p class="font-sans text-sm tracking-wide text-stone-500 dark:text-stone-500">© 2024 Earth &amp; Hearth. A Journal of Culinary Discovery.</p>
+<p class="font-sans text-sm tracking-wide text-stone-500 dark:text-stone-500 mt-1">台中市清水區中山路 | 04-2622-XXXX</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-sans text-sm tracking-wide text-stone-500 dark:text-stone-500 hover:text-[#C35B3E] dark:hover:text-orange-300 transition-colors" href="#">About Us</a>
+<a class="font-sans text-sm tracking-wide text-stone-500 dark:text-stone-500 hover:text-[#C35B3E] dark:hover:text-orange-300 transition-colors" href="#">Contact</a>
+<a class="font-sans text-sm tracking-wide text-stone-500 dark:text-stone-500 hover:text-[#C35B3E] dark:hover:text-orange-300 transition-colors" href="#">Privacy Policy</a>
+<a class="font-sans text-sm tracking-wide text-stone-500 dark:text-stone-500 hover:text-[#C35B3E] dark:hover:text-orange-300 transition-colors" href="#">Instagram</a>
+<a class="font-sans text-sm tracking-wide text-stone-500 dark:text-stone-500 hover:text-[#C35B3E] dark:hover:text-orange-300 transition-colors" href="#">Local Guides</a>
+</div>
+</footer>
+</body></html>
